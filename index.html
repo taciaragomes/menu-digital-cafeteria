@@ -1,91 +1,67 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
-  
-  <head>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça nosso cardápio de brunch e bebidas.">
+  <title>RocketCoffee | Cardápio Digital</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <meta charset="UTF-8">
-    <metan name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RocketCoffee</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
 
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
+<body>
+  <header>
+    <h1>Rocket<span>Coffee</span></h1>
+    <p>Aberto todos os dias: 8h às 21h</p>
+  </header>
 
-    <header>
-     <h1>Rocket<span>Coffee</h1>
-     <p>Aberto todos os dias. 8h-21h</p>
-    </header>
-
-
-    <section>
-      <h2>Brunch</h2>
-
+  <main>
+    <section aria-labelledby="brunch">
+      <h2 id="brunch">Brunch</h2>
       <ul>
         <li>
           <div class="details">
             <h3>Waffle Doce</h3>
-            <p class="description">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            </p>
+            <p class="description">Delicioso waffle preparado especialmente para você.</p>
           </div>
-          <strong class="price">
-            <R1>37.70</R1>
-          </strong>
-
+          <strong class="price">R$ 37,70</strong>
         </li>
 
-
-         <li>
+        <li>
           <div class="details">
-            <h3>Maça Doce</h3>
-            <p class="description">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            </p>
+            <h3>Maçã Doce</h3>
+            <p class="description">Uma sobremesa saborosa e irresistível.</p>
           </div>
-          <strong class="price">
-            <R1>17.70</R1>
-          </strong>
-        </li>      
-     </ul>
-
+          <strong class="price">R$ 17,70</strong>
+        </li>
+      </ul>
     </section>
 
-       <section>
-      <h2>Bebidas</h2>
-
+    <section aria-labelledby="bebidas">
+      <h2 id="bebidas">Bebidas</h2>
       <ul>
         <li>
           <div class="details">
             <h3>Vinho Tinto</h3>
-            <p class="description">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            </p>
+            <p class="description">Uma opção clássica para acompanhar sua refeição.</p>
           </div>
-          <strong class="price">
-            <R1>37.70</R1>
-          </strong>
-
+          <strong class="price">R$ 37,70</strong>
         </li>
 
-
-         <li>
+        <li>
           <div class="details">
-            <h3>Água com gás</h3>
-            <p class="description">
-              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            </p>
+            <h3>Água com Gás</h3>
+            <p class="description">Refrescante e ideal para qualquer momento.</p>
           </div>
-          <strong class="price">
-            <R1>7.70</R1>
-          </strong>
-        </li>      
-     </ul>
-
+          <strong class="price">R$ 7,70</strong>
+        </li>
+      </ul>
     </section>
-
-  </body>
+  </main>
+</body>
 </html>
